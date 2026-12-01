@@ -1042,17 +1042,10 @@ button {
     gap: 10px;
 }
 
-.stack-tags span {
-    display: flex;
-    align-items: center;
+.stack-tags .stack-skill {
     min-height: 46px;
     padding: 10px 12px;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    background: var(--white);
-    color: var(--blue);
     font-size: 11px;
-    font-weight: 600;
 }
 
 .interest-box {
@@ -1195,9 +1188,4 @@ button {
         color: #f1f5f9;
     }
 
-    body.dark-mode .stack-tags span {
-        background: #162437;
-        border-color: #2b4058;
-        color: #bfdbfe;
-    }
 }
