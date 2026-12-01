@@ -1027,28 +1027,29 @@ button {
 }
 
 .stack-group {
-    padding: 18px;
-    background: var(--white);
-    border: 1px solid var(--border);
-    border-radius: 12px;
+    min-width: 0;
 }
 
 .stack-group h3 {
-    margin-bottom: 12px;
+    margin: 0 0 12px;
     color: var(--navy);
     font-size: 14px;
 }
 
 .stack-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 7px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
 }
 
 .stack-tags span {
-    padding: 6px 9px;
-    border-radius: 999px;
-    background: var(--light-blue);
+    display: flex;
+    align-items: center;
+    min-height: 46px;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--white);
     color: var(--blue);
     font-size: 11px;
     font-weight: 600;
@@ -1190,17 +1191,13 @@ button {
         color: #dbe5f2;
     }
 
-    body.dark-mode .stack-group {
-        background: #162437;
-        border-color: #2b4058;
-    }
-
     body.dark-mode .stack-group h3 {
         color: #f1f5f9;
     }
 
     body.dark-mode .stack-tags span {
-        background: #203b5b;
+        background: #162437;
+        border-color: #2b4058;
         color: #bfdbfe;
     }
 }
