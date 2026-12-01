@@ -476,6 +476,50 @@ button {
     line-height: 1.8;
 }
 
+.project-card-featured {
+    grid-column: span 2;
+    border-color: #93c5fd;
+    background: linear-gradient(145deg, var(--white), #eff6ff);
+}
+
+.project-card-featured .project-icon {
+    background: var(--navy);
+    color: #bfdbfe;
+}
+
+.project-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 15px;
+}
+
+.project-meta span {
+    padding: 5px 8px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--blue);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.project-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 17px;
+}
+
+.project-actions a {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.project-actions a:hover {
+    color: var(--navy);
+    text-decoration: underline;
+}
+
 /* SKILLS */
 
 .skills-grid {
@@ -532,7 +576,7 @@ button {
 
 .contact-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
@@ -698,9 +742,16 @@ button {
 
     .about-content,
     .projects-grid,
-    .contact-grid,
     .stack-showcase {
         grid-template-columns: 1fr;
+    }
+
+    .project-card-featured {
+        grid-column: auto;
+    }
+
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .stack-tags {
@@ -730,6 +781,10 @@ button {
     }
 
     .stack-tags {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-grid {
         grid-template-columns: 1fr;
     }
 }
@@ -1060,10 +1115,31 @@ button {
         line-height: 1.1;
     }
 
+    .project-card-featured {
+        grid-column: auto;
+        background: white;
+    }
+
     .project-card p {
         margin: 0;
         font-size: 7pt;
         line-height: 1.25;
+    }
+
+    .project-meta {
+        gap: 3px;
+        margin-top: 4px;
+    }
+
+    .project-meta span,
+    .project-actions a {
+        padding: 2px 4px;
+        font-size: 5.8pt;
+    }
+
+    .project-actions {
+        gap: 6px;
+        margin-top: 4px;
     }
 
     .skills-grid {
@@ -1211,6 +1287,16 @@ button {
     body.dark-mode .btn-outline-dark {
         background: #162437;
         border-color: #2b4058;
+    }
+
+    body.dark-mode .project-card-featured {
+        background: linear-gradient(145deg, #162437, #193554);
+        border-color: #60a5fa;
+    }
+
+    body.dark-mode .project-meta span {
+        border-color: #2b4058;
+        color: #bfdbfe;
     }
 
     body.dark-mode .education-icon,
