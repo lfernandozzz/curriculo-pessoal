@@ -28,10 +28,16 @@
                 <a href="#contato">Contato</a>
             </nav>
 
-            <button class="btn btn-light btn-header" onclick="gerarPDF()">
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Ativar modo escuro" aria-pressed="false">
+                    <i data-lucide="moon"></i>
+                    <span class="theme-toggle-label">Modo escuro</span>
+                </button>
+                <button class="btn btn-light btn-header" onclick="gerarPDF()">
                 <i data-lucide="download"></i>
                 Currículo PDF
-            </button>
+                </button>
+            </div>
         </div>
     </header>
 
