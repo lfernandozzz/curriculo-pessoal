@@ -794,3 +794,257 @@ button {
         color: var(--navy);
     }
 }
+
+/* CURRÍCULO COMPACTO EM UMA PÁGINA */
+@media print {
+    @page {
+        size: A4;
+        margin: 8mm;
+    }
+
+    html,
+    body {
+        width: 210mm;
+        min-height: 0;
+    }
+
+    body {
+        font-size: 8.2pt;
+        line-height: 1.25;
+        color: var(--text);
+    }
+
+    main {
+        display: block;
+    }
+
+    .container {
+        width: 100%;
+        max-width: none;
+    }
+
+    .hero {
+        padding: 0 0 7px;
+        border-bottom: 2px solid var(--blue);
+    }
+
+    .hero h1 {
+        margin: 2px 0 1px;
+        font-size: 25pt;
+        line-height: 1.05;
+    }
+
+    .hero h2 {
+        margin: 3px 0;
+        font-size: 11pt;
+    }
+
+    .hero-description {
+        max-width: 100%;
+        margin: 3px 0;
+        font-size: 8.5pt;
+    }
+
+    .greeting,
+    .hero-location {
+        font-size: 8pt;
+    }
+
+    .tag {
+        padding: 2px 6px;
+        font-size: 6.5pt;
+    }
+
+    .section {
+        padding: 7px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 5px;
+    }
+
+    .section-heading span,
+    .card-label,
+    .project-type,
+    .status {
+        font-size: 6.5pt;
+        letter-spacing: .08em;
+    }
+
+    .section-heading h2 {
+        margin: 1px 0;
+        font-size: 12pt;
+        line-height: 1.1;
+    }
+
+    .section-heading p {
+        margin: 2px 0 0;
+        font-size: 7.5pt;
+    }
+
+    .about-content {
+        display: grid;
+        grid-template-columns: 1.55fr 1fr;
+        gap: 12px;
+    }
+
+    .about-text p {
+        margin: 0 0 4px;
+        font-size: 8pt;
+    }
+
+    .about-details {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4px 8px;
+    }
+
+    .detail {
+        gap: 5px;
+    }
+
+    .detail svg {
+        width: 12px;
+        height: 12px;
+    }
+
+    .detail small,
+    .detail strong {
+        font-size: 7pt;
+    }
+
+    .education-card {
+        display: flex;
+        gap: 8px;
+        padding: 7px 10px;
+    }
+
+    .education-icon,
+    .project-icon {
+        width: 25px;
+        height: 25px;
+    }
+
+    .education-card h3 {
+        margin: 2px 0;
+        font-size: 9.5pt;
+    }
+
+    .education-card p,
+    .education-card small {
+        font-size: 7.5pt;
+    }
+
+    .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 6px;
+    }
+
+    .project-card {
+        min-height: 0;
+        padding: 7px;
+    }
+
+    .project-card h3 {
+        margin: 4px 0 3px;
+        font-size: 8.5pt;
+        line-height: 1.1;
+    }
+
+    .project-card p {
+        margin: 0;
+        font-size: 7pt;
+        line-height: 1.25;
+    }
+
+    .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 5px;
+    }
+
+    .skill {
+        min-height: 28px;
+        padding: 4px;
+        gap: 3px;
+        font-size: 7pt;
+        text-align: center;
+    }
+
+    .skill svg {
+        width: 13px;
+        height: 13px;
+    }
+
+    .stack-line {
+        margin: 5px 0;
+        font-size: 7pt;
+        line-height: 1.25;
+    }
+
+    .interest-box {
+        display: flex;
+        gap: 7px;
+        margin-top: 5px;
+        padding: 6px 8px;
+    }
+
+    .interest-box h3 {
+        margin: 0 0 2px;
+        font-size: 8pt;
+    }
+
+    .interest-box p {
+        margin: 0;
+        font-size: 7pt;
+    }
+
+    #contato {
+        padding-top: 5px;
+    }
+
+    #contato .section-heading h2 {
+        display: inline;
+        margin-right: 6px;
+    }
+
+    #contato .section-heading p {
+        display: inline;
+    }
+
+    .contact-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 6px;
+        margin-top: 5px;
+    }
+
+    .contact-card {
+        gap: 5px;
+        padding: 5px 7px;
+    }
+
+    .contact-card svg {
+        width: 13px;
+        height: 13px;
+    }
+
+    .contact-card small,
+    .contact-card strong {
+        font-size: 6.8pt;
+    }
+
+    .section-gray {
+        padding-top: 6px;
+        padding-bottom: 6px;
+    }
+
+    .section,
+    .education-card,
+    .project-card,
+    .interest-box,
+    .contact-card {
+        break-inside: avoid;
+    }
+}
