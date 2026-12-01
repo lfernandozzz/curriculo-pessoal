@@ -561,6 +561,23 @@ button {
     flex-shrink: 0;
 }
 
+.contact-card-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--light-blue);
+    padding: 13px;
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.contact-card-icon img {
+    width: 19px;
+    height: 19px;
+}
+
 .contact-card small {
     display: block;
     color: var(--muted);
@@ -1121,6 +1138,18 @@ button {
         height: 13px;
     }
 
+    .contact-card-icon {
+        padding: 5px;
+        width: 13px;
+        height: 13px;
+        border-radius: 4px;
+    }
+
+    .contact-card-icon img {
+        width: 9px;
+        height: 9px;
+    }
+
     .contact-card small,
     .contact-card strong {
         font-size: 6.8pt;
@@ -1186,7 +1215,8 @@ button {
 
     body.dark-mode .education-icon,
     body.dark-mode .project-icon,
-    body.dark-mode .contact-card > i {
+    body.dark-mode .contact-card > i,
+    body.dark-mode .contact-card-icon {
         background: #203b5b;
     }
 
