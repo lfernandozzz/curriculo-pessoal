@@ -681,7 +681,8 @@ button {
 
     .about-content,
     .projects-grid,
-    .contact-grid {
+    .contact-grid,
+    .stack-showcase {
         grid-template-columns: 1fr;
     }
 
@@ -1012,13 +1013,48 @@ button {
         height: 13px;
     }
 
-    .stack-line {
-        margin: 5px 0;
-        font-size: 7pt;
-        line-height: 1.25;
-    }
+.stack-line {
+    margin: 5px 0;
+    font-size: 7pt;
+    line-height: 1.25;
+}
 
-    .interest-box {
+.stack-showcase {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 24px 0 4px;
+}
+
+.stack-group {
+    padding: 18px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.stack-group h3 {
+    margin-bottom: 12px;
+    color: var(--navy);
+    font-size: 14px;
+}
+
+.stack-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.stack-tags span {
+    padding: 6px 9px;
+    border-radius: 999px;
+    background: var(--light-blue);
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.interest-box {
         display: flex;
         gap: 7px;
         margin-top: 5px;
@@ -1081,6 +1117,10 @@ button {
     .interest-box,
     .contact-card {
         break-inside: avoid;
+    }
+
+    .stack-showcase {
+        display: none;
     }
 }
 
@@ -1148,5 +1188,19 @@ button {
 
     body.dark-mode .stack-line {
         color: #dbe5f2;
+    }
+
+    body.dark-mode .stack-group {
+        background: #162437;
+        border-color: #2b4058;
+    }
+
+    body.dark-mode .stack-group h3 {
+        color: #f1f5f9;
+    }
+
+    body.dark-mode .stack-tags span {
+        background: #203b5b;
+        color: #bfdbfe;
     }
 }
