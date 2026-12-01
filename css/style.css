@@ -752,6 +752,10 @@ button {
 }
 
 /* STACKS */
+.stack-line {
+    display: none;
+}
+
 .stack-showcase {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -1086,8 +1090,9 @@ button {
     }
 
 .stack-line {
-    margin: 5px 0;
-    font-size: 7pt;
+        display: block;
+        margin: 5px 0;
+        font-size: 7pt;
     line-height: 1.25;
 }
 
