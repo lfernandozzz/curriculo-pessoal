@@ -686,6 +686,10 @@ button {
         grid-template-columns: 1fr;
     }
 
+    .stack-tags {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .about-details {
         grid-template-columns: 1fr 1fr;
     }
@@ -708,6 +712,10 @@ button {
         grid-template-columns: 1fr;
     }
 
+    .stack-tags {
+        grid-template-columns: 1fr;
+    }
+}
     .about-details {
         grid-template-columns: 1fr;
     }
@@ -1038,7 +1046,7 @@ button {
 
 .stack-tags {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 10px;
 }
 
