@@ -12,7 +12,10 @@ A ideia foi usar React sem complicar. Não há Redux, roteamento, banco de dados
 index.html          Ponto de entrada da página e metadados
 package.json        Dependências e comandos do projeto
 vercel.json         Configuração do build publicado
-src/main.jsx        Componentes, dados e comportamento React
+src/main.jsx        Entrada da aplicação React
+src/App.jsx         Componente principal, estado e efeitos
+src/components.jsx  Componentes visuais reutilizáveis
+src/data.js         Projetos, contatos, stacks e habilidades
 src/styles.css      Estilos visuais e impressão do currículo
 ```
 
@@ -24,7 +27,7 @@ O arquivo `src/main.jsx` chama `createRoot` para montar o componente principal d
 createRoot(document.getElementById('root')).render(<App />)
 ```
 
-`App` é o componente principal. Ele organiza os componentes `Header`, `Hero`, `About`, `Education`, `Projects`, `Skills` e `Contact`.
+`App` é o componente principal, localizado em `src/App.jsx`. Ele organiza os componentes `Header`, `Hero`, `About`, `Education`, `Projects`, `Skills` e `Contact`, que ficam em `src/components.jsx`. Os dados usados pelas listas ficam em `src/data.js`, separados da estrutura visual.
 
 ### Componentes
 
@@ -46,7 +49,7 @@ function SectionHeading({ eyebrow, title, children }) {
 
 ### Arrays e `.map()`
 
-Os projetos, contatos, competências e stacks ficam em arrays no início do arquivo. O método `.map()` transforma cada item em JSX:
+Os projetos, contatos, competências e stacks ficam em arrays no arquivo `src/data.js`. O método `.map()` transforma cada item em JSX dentro dos componentes:
 
 ```jsx
 {projects.map((project) => (
