@@ -787,7 +787,7 @@ button {
     .contact-grid {
         grid-template-columns: 1fr;
     }
-}
+
     .about-details {
         grid-template-columns: 1fr;
     }
