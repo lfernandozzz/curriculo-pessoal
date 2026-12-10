@@ -156,7 +156,6 @@ function Skills() {
             <div className="stack-tags">{group.items.map(([slug, label]) => <div className="skill stack-skill" key={label}><img className="stack-tech-icon" src={`https://cdn.simpleicons.org/${slug}/174b83`} alt="" />{label}</div>)}</div>
           </div>)}
         </div>
-        <div className="interest-box"><Icon name="chart-no-axes-combined" /><div><h3>Interesse em Business Intelligence</h3><p>Interesse em desenvolver conhecimentos em análise de dados, planilhas, visualização de informações e criação de dashboards para apoiar decisões.</p></div></div>
       </div>
     </section>
   );
