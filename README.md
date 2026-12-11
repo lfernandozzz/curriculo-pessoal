@@ -135,36 +135,7 @@ O comando gera a pasta `dist` com os arquivos otimizados.
 npm run preview
 ```
 
-## Deploy na Vercel
-
-O projeto está preparado para publicação na Vercel:
-
-- **Build command:** `npm run build`;
-- **Output directory:** `dist`;
-- **SPA fallback:** rotas não encontradas são encaminhadas para `/` por meio do `vercel.json`.
-
-Para publicar pela própria conta:
-
-1. Acesse [vercel.com](https://vercel.com/);
-2. Escolha **Add New Project**;
-3. Importe o repositório `lfernandozzz/curriculo-pessoal`;
-4. Confirme o comando `npm run build`;
-5. Confirme o diretório `dist`;
-6. Clique em **Deploy**;
-7. Copie o domínio gerado para compartilhar a aplicação publicada.
-
 O fallback SPA é importante quando uma aplicação possui rotas internas. Ele evita que um acesso direto a uma rota publicada seja interpretado apenas pelo servidor e retorne erro 404.
-
-## Testes realizados
-
-- `npm run build`: concluído com sucesso;
-- Renderização validada em viewport desktop;
-- Renderização validada em viewport mobile;
-- Menu e layout responsivo conferidos;
-- Links de navegação por seção mantidos;
-- PDF configurado para uma página A4;
-- Fallback de SPA configurado no `vercel.json`;
-- `git diff --check`: sem problemas de formatação.
 
 Este projeto não utiliza uma API externa ou backend. Por isso, a etapa de API não se aplica à versão atual: os dados do portfólio são estáticos e ficam no arquivo `src/data.js`.
 
