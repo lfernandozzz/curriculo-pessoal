@@ -16,15 +16,15 @@ O projeto foi construído com React e Vite, usando JavaScript básico. A interfa
 ## Acesse o projeto
 
 - **Repositório:** [github.com/lfernandozzz/curriculo-pessoal](https://github.com/lfernandozzz/curriculo-pessoal)
-- **Deploy:** publicação na Vercel configurada para este repositório. O endereço público será incluído nesta seção após a autenticação da conta Vercel.
+- **Deploy:** [ver deployment na Vercel](https://vercel.com/luis-fernando2/curriculo-pessoal/TnFq76ns9cfTpeMDeLdWxgUdAahT)
 
 ## Capturas de tela
 
-### Desktop
+### Desktop — captura real do portfólio
 
 ![Portfólio em tela desktop](docs/screenshots/portfolio-desktop.png)
 
-### Mobile
+### Mobile — captura real do portfólio
 
 ![Portfólio em tela mobile](docs/screenshots/portfolio-mobile.png)
 
@@ -151,7 +151,7 @@ Para publicar pela própria conta:
 4. Confirme o comando `npm run build`;
 5. Confirme o diretório `dist`;
 6. Clique em **Deploy**;
-7. Copie o domínio gerado e coloque-o acima, na seção **Acesse o projeto**.
+7. Copie o domínio gerado para compartilhar a aplicação publicada.
 
 O fallback SPA é importante quando uma aplicação possui rotas internas. Ele evita que um acesso direto a uma rota publicada seja interpretado apenas pelo servidor e retorne erro 404.
 
