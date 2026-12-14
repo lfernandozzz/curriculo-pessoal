@@ -40,7 +40,6 @@ O projeto foi construído com React e Vite, usando JavaScript básico. A interfa
 - Modo escuro com preferência salva no navegador;
 - Menu responsivo para celulares;
 - Navegação por âncoras entre as seções;
-- Currículo preparado para impressão em uma página A4;
 - Links clicáveis para e-mail, WhatsApp, LinkedIn, Instagram e GitHub.
 
 ## Tecnologias utilizadas
@@ -60,7 +59,6 @@ O projeto foi construído com React e Vite, usando JavaScript básico. A interfa
 - Lucide para ícones de interface;
 - Simple Icons para ícones das tecnologias;
 - `localStorage` para salvar o tema escolhido;
-- `window.print()` e `@media print` para o currículo em PDF.
 
 ### Publicação
 
@@ -101,6 +99,16 @@ curriculo-pessoal/
 
 O fallback SPA é importante quando uma aplicação possui rotas internas. Ele evita que um acesso direto a uma rota publicada seja interpretado apenas pelo servidor e retorne erro 404.
 
+## Testes realizados
+
+- `npm run build`: concluído com sucesso;
+- Renderização validada em viewport desktop;
+- Renderização validada em viewport mobile;
+- Menu e layout responsivo conferidos;
+- Links de navegação por seção mantidos;
+- Fallback de SPA configurado no `vercel.json`;
+- `git diff --check`: sem problemas de formatação.
+
 Este projeto não utiliza uma API externa ou backend. Por isso, a etapa de API não se aplica à versão atual: os dados do portfólio são estáticos e ficam no arquivo `src/data.js`.
 
 ## Reflexão
@@ -109,7 +117,7 @@ Este projeto não utiliza uma API externa ou backend. Por isso, a etapa de API n
 
 Ter um projeto documentado e publicado mostra que o desenvolvedor consegue ir além de escrever código. Também demonstra organização, capacidade de explicar decisões, atenção aos detalhes e domínio do processo de entrega. Um projeto online permite que outra pessoa veja o resultado funcionando, conheça as tecnologias usadas e entenda como executar o código.
 
-A publicação também transforma o repositório em uma evidência prática. Em vez de apenas afirmar que conheço React, posso apresentar uma aplicação real com componentes, estado, responsividade, impressão em PDF e organização de dados.
+A publicação também transforma o repositório em uma evidência prática. Em vez de apenas afirmar que conheço React, posso apresentar uma aplicação real com componentes, estado, responsividade e organização de dados.
 
 ## Autor
 

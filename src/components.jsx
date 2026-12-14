@@ -42,10 +42,6 @@ function Header({ darkMode, menuOpen, onToggleTheme, onToggleMenu }) {
             <Icon name={darkMode ? 'sun' : 'moon'} />
             <span className="theme-toggle-label">{darkMode ? 'Modo claro' : 'Modo escuro'}</span>
           </button>
-          <button className="btn btn-light btn-header" type="button" onClick={() => window.print()}>
-            <Icon name="download" />
-            Currículo PDF
-          </button>
         </div>
       </div>
     </header>
@@ -172,7 +168,7 @@ function Contact() {
             <div><small>{label}</small><strong>{value}</strong></div>
           </a>)}
         </div>
-        <div className="contact-actions"><button className="btn btn-primary" type="button" onClick={() => window.print()}><Icon name="download" />Baixar currículo em PDF</button><a href="mailto:luis252fernando@gmail.com" className="btn btn-outline-dark"><Icon name="send" />Enviar e-mail</a></div>
+        <div className="contact-actions"><a href="mailto:luis252fernando@gmail.com" className="btn btn-outline-dark"><Icon name="send" />Enviar e-mail</a></div>
       </div>
     </section>
   );
