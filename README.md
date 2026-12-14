@@ -119,6 +119,12 @@ Ter um projeto documentado e publicado mostra que o desenvolvedor consegue ir al
 
 A publicação também transforma o repositório em uma evidência prática. Em vez de apenas afirmar que conheço React, posso apresentar uma aplicação real com componentes, estado, responsividade e organização de dados.
 
+### Por que o README é a primeira coisa que um recrutador lê?
+
+O README normalmente é a porta de entrada do repositório. Antes de abrir todos os arquivos, o recrutador precisa entender rapidamente o que foi construído, qual problema o projeto resolve, quais tecnologias foram usadas e onde pode visualizar o resultado.
+
+Um README bem escrito reduz o tempo necessário para avaliar o projeto. As capturas mostram o resultado visual, as instruções permitem executar a aplicação e os links de deploy e repositório facilitam a verificação. Isso transmite clareza e cuidado com a entrega.
+
 ## Autor
 
 **Luis Fernando Santos Sampaio**
