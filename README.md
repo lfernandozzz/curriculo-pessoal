@@ -97,43 +97,7 @@ curriculo-pessoal/
 - `src/styles.css`: define layout, cores, responsividade, tema escuro e impressão;
 - `vercel.json`: configura o build e o redirecionamento de rotas da SPA.
 
-## Como executar localmente
 
-### Pré-requisitos
-
-- Node.js instalado;
-- npm instalado;
-- Git instalado, caso o repositório seja clonado.
-
-### Instalação
-
-```bash
-git clone https://github.com/lfernandozzz/curriculo-pessoal.git
-cd curriculo-pessoal
-npm install
-```
-
-### Desenvolvimento
-
-```bash
-npm run dev
-```
-
-Depois, abra o endereço indicado pelo Vite, normalmente `http://localhost:5173`.
-
-### Build de produção
-
-```bash
-npm run build
-```
-
-O comando gera a pasta `dist` com os arquivos otimizados.
-
-### Testar o build localmente
-
-```bash
-npm run preview
-```
 
 O fallback SPA é importante quando uma aplicação possui rotas internas. Ele evita que um acesso direto a uma rota publicada seja interpretado apenas pelo servidor e retorne erro 404.
 
@@ -146,12 +110,6 @@ Este projeto não utiliza uma API externa ou backend. Por isso, a etapa de API n
 Ter um projeto documentado e publicado mostra que o desenvolvedor consegue ir além de escrever código. Também demonstra organização, capacidade de explicar decisões, atenção aos detalhes e domínio do processo de entrega. Um projeto online permite que outra pessoa veja o resultado funcionando, conheça as tecnologias usadas e entenda como executar o código.
 
 A publicação também transforma o repositório em uma evidência prática. Em vez de apenas afirmar que conheço React, posso apresentar uma aplicação real com componentes, estado, responsividade, impressão em PDF e organização de dados.
-
-### Por que o README é a primeira coisa que um recrutador lê?
-
-O README normalmente é a porta de entrada do repositório. Antes de abrir todos os arquivos, o recrutador precisa entender rapidamente o que foi construído, qual problema o projeto resolve, quais tecnologias foram usadas e onde pode visualizar o resultado.
-
-Um README bem escrito reduz o tempo necessário para avaliar o projeto. As capturas mostram o resultado visual, as instruções permitem executar a aplicação e os links de deploy e repositório facilitam a verificação. Isso transmite clareza e cuidado com a entrega.
 
 ## Autor
 
